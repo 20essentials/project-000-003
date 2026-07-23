@@ -1,3 +1,7 @@
-![n1](preview/N1.png)
-![n2](preview/N2.png)
-![n3](preview/N3.png)
+[![Foto Preview](preview/project-3.avif)](https://20essentials.github.io/project-000-003)
+
+<div align="center" style="display: flex; justify-content: center;">
+  <a  href="https://github.com/20essentials/project-000-002" target="_blank">&#8592;</a>
+  &nbsp;&nbsp;
+  <a  href="https://github.com/20essentials/project-000-004" target="_blank">&#8594;</a>
+</div>
