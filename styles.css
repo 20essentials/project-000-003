@@ -21,12 +21,10 @@ html {
   position: fixed;
   z-index: 10;
 
-
   a {
-    padding: .5rem 1rem;
+    padding: 0.5rem 1rem;
     text-decoration: none;
     color: white;
-
 
     &:hover {
       background-color: #00ffff88;
@@ -52,15 +50,14 @@ html {
   * {
     width: 70%;
     margin-inline: auto;
-    font-family: -apple-system, system-ui, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
-
+    font-family: -apple-system, system-ui, BlinkMacSystemFont, 'Segoe UI', Roboto,
+      Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
   }
 
   p {
     font-size: 1.1rem;
   }
 }
-
 
 .thirdBlock {
   height: max-content;
@@ -100,7 +97,7 @@ html {
 
       tr {
         border: 3px solid black;
-        padding: .5rem;
+        padding: 0.5rem;
         text-align: center;
         font-weight: 600;
       }
@@ -127,7 +124,7 @@ html {
       }
 
       .loader:before {
-        content: "";
+        content: '';
         position: absolute;
         inset: 40px;
         z-index: 10;
@@ -149,26 +146,31 @@ html {
       }
 
       .loader span {
-        background-image: linear-gradient(-225deg,
-            lime 0%,
-            violet 50%,
-            cyan 100%);
+        background-image: linear-gradient(
+          -225deg,
+          lime 0%,
+          violet 50%,
+          cyan 100%
+        );
       }
     }
   }
 
   .thirdBlock-right-top {
     .left {
-
       .spinner {
-        background-image: linear-gradient(rgb(186, 66, 255) 35%, rgb(0, 225, 255));
+        background-image: linear-gradient(
+          rgb(186, 66, 255) 35%,
+          rgb(0, 225, 255)
+        );
         width: 250px;
         height: 250px;
         animation: spinning82341 1.7s linear infinite;
         text-align: center;
         border-radius: 50%;
         filter: blur(1px);
-        box-shadow: 0px -5px 20px 0px rgb(186, 66, 255), 0px 5px 20px 0px rgb(0, 225, 255);
+        box-shadow: 0px -5px 20px 0px rgb(186, 66, 255),
+          0px 5px 20px 0px rgb(0, 225, 255);
       }
 
       .spinner1 {
@@ -178,14 +180,11 @@ html {
         border-radius: 50%;
         filter: blur(10px);
       }
-
-
     }
   }
 
   .thirdBlock-left-bottom {
     .left {
-
       .loader1 {
         position: relative;
         width: 250px;
@@ -276,7 +275,11 @@ html {
       }
 
       .wheel {
-        background: radial-gradient(100% 100% at center, hsla(0, 0%, 60%, 0) 47.8%, hsl(0, 0%, 60%) 48%);
+        background: radial-gradient(
+          100% 100% at center,
+          hsla(0, 0%, 60%, 0) 47.8%,
+          hsl(0, 0%, 60%) 48%
+        );
         z-index: 2;
       }
 
@@ -374,7 +377,16 @@ html {
       .hamster__limb--br,
       .hamster__limb--bl {
         border-radius: 0.75em 0.75em 0 0;
-        clip-path: polygon(0 0, 100% 0, 100% 30%, 70% 90%, 70% 100%, 30% 100%, 40% 90%, 0% 30%);
+        clip-path: polygon(
+          0 0,
+          100% 0,
+          100% 30%,
+          70% 90%,
+          70% 100%,
+          30% 100%,
+          40% 90%,
+          0% 30%
+        );
         top: 1em;
         left: 2.8em;
         width: 1.5em;
@@ -409,11 +421,18 @@ html {
 
       .spoke {
         animation: spoke var(--dur) linear infinite;
-        background: radial-gradient(100% 100% at center, hsl(0, 0%, 60%) 4.8%, hsla(0, 0%, 60%, 0) 5%),
-          linear-gradient(hsla(0, 0%, 55%, 0) 46.9%, hsl(0, 0%, 65%) 47% 52.9%, hsla(0, 0%, 65%, 0) 53%) 50% 50% / 99% 99% no-repeat;
+        background: radial-gradient(
+            100% 100% at center,
+            hsl(0, 0%, 60%) 4.8%,
+            hsla(0, 0%, 60%, 0) 5%
+          ),
+          linear-gradient(
+              hsla(0, 0%, 55%, 0) 46.9%,
+              hsl(0, 0%, 65%) 47% 52.9%,
+              hsla(0, 0%, 65%, 0) 53%
+            )
+            50% 50% / 99% 99% no-repeat;
       }
-
-
     }
   }
 
@@ -434,12 +453,9 @@ html {
       background-color: violet;
     }
   }
-
-
 }
 
-
-.contact  {
+.contact {
   display: flex;
   width: 100%;
   min-height: 100vh;
@@ -477,22 +493,23 @@ html {
 
       * {
         width: 100%;
-        margin-bottom: .5rem;
+        margin-bottom: 0.5rem;
         font-family: cursive;
       }
 
-      input, textarea {
-        padding: .5rem;
+      input,
+      textarea {
+        padding: 0.5rem;
         outline: none;
         border: none;
       }
 
-      input[type=reset] {
+      input[type='reset'] {
         width: 50%;
         margin-inline: auto;
         border-radius: 999px;
         display: block;
-        transition: all .3s ease-in-out;
+        transition: all 0.3s ease-in-out;
 
         &:hover {
           background-color: black;
@@ -533,7 +550,6 @@ html {
 
 /* Animations */
 @keyframes hamster {
-
   from,
   to {
     transform: rotate(4deg) translate(-0.8em, 1.85em);
@@ -545,7 +561,6 @@ html {
 }
 
 @keyframes hamsterHead {
-
   from,
   25%,
   50%,
@@ -563,7 +578,6 @@ html {
 }
 
 @keyframes hamsterEye {
-
   from,
   90%,
   to {
@@ -576,7 +590,6 @@ html {
 }
 
 @keyframes hamsterEar {
-
   from,
   25%,
   50%,
@@ -594,7 +607,6 @@ html {
 }
 
 @keyframes hamsterBody {
-
   from,
   25%,
   50%,
@@ -612,7 +624,6 @@ html {
 }
 
 @keyframes hamsterFRLimb {
-
   from,
   25%,
   50%,
@@ -630,7 +641,6 @@ html {
 }
 
 @keyframes hamsterFLLimb {
-
   from,
   25%,
   50%,
@@ -648,7 +658,6 @@ html {
 }
 
 @keyframes hamsterBRLimb {
-
   from,
   25%,
   50%,
@@ -666,7 +675,6 @@ html {
 }
 
 @keyframes hamsterBLLimb {
-
   from,
   25%,
   50%,
@@ -684,7 +692,6 @@ html {
 }
 
 @keyframes hamsterTail {
-
   from,
   25%,
   50%,
@@ -714,7 +721,6 @@ html {
 /* ====================== MEDIA QUERIES ================== */
 
 @media (width <=1200px) {
-
   .firstBlock,
   .secondBlock {
     height: 100vh;
@@ -776,56 +782,50 @@ html {
       }
     }
   }
-
-
 }
 
 @media (width <= 900px) {
-  
-.thirdBlock {
-  .thirdBlock-left-top,
-  .thirdBlock-right-top,
-  .thirdBlock-left-bottom,
-  .thirdBlock-right-bottom {
-    flex: 100%;
-    height: max-content;
-  }
+  .thirdBlock {
+    .thirdBlock-left-top,
+    .thirdBlock-right-top,
+    .thirdBlock-left-bottom,
+    .thirdBlock-right-bottom {
+      flex: 100%;
+      height: max-content;
+    }
 
-  .thirdBlock-left-bottom {
-    order: 1;
-  }
-  .thirdBlock-right-top {
-    order: 2;
-  }
-  .thirdBlock-right-bottom {
-    order: 3;
-  }
-}
-
-.contact {
-  flex-direction: column;
-
-
-
-  .contact-left {
-    iframe {
-      width: 100%;
-      height: 100%;
+    .thirdBlock-left-bottom {
+      order: 1;
+    }
+    .thirdBlock-right-top {
+      order: 2;
+    }
+    .thirdBlock-right-bottom {
+      order: 3;
     }
   }
 
-  .contact-right {
-    flex-grow: 1;
-    flex-basis: 70%;
-    padding: 14rem;
-  
-    form {
-      width: 100%;
-      height: 100%;
+  .contact {
+    flex-direction: column;
+
+    .contact-left {
+      iframe {
+        width: 100%;
+        height: 100%;
+      }
+    }
+
+    .contact-right {
+      flex-grow: 1;
+      flex-basis: 70%;
+      padding: 14rem;
+
+      form {
+        width: 100%;
+        height: 100%;
+      }
     }
   }
-}
-
 }
 
 @media (width <= 500px) and (orientation: portrait) {
@@ -838,7 +838,6 @@ html {
       min-height: 100vh;
       flex-direction: column;
       order: 0;
-      
 
       .left {
         flex-grow: 1;
@@ -870,28 +869,25 @@ html {
     }
   }
 
-  
-.contact {
-  flex-direction: column;
+  .contact {
+    flex-direction: column;
 
+    .contact-left {
+      iframe {
+        width: 100%;
+        height: 100%;
+      }
+    }
 
+    .contact-right {
+      flex-grow: 1;
+      flex-basis: 70%;
+      padding: 4.8rem;
 
-  .contact-left {
-    iframe {
-      width: 100%;
-      height: 100%;
+      form {
+        width: 100%;
+        height: 100%;
+      }
     }
   }
-
-  .contact-right {
-    flex-grow: 1;
-    flex-basis: 70%;
-    padding: 4.8rem;
-  
-    form {
-      width: 100%;
-      height: 100%;
-    }
-  }
-}
 }
