@@ -39,7 +39,7 @@ html {
 }
 
 .firstBlock {
-  background-image: url('fotos_with_reference_AVIF/img-2.avif');
+  background-image: url('assets/img-2.avif');
   background-size: cover;
   background-position: center;
 }
